@@ -1,0 +1,16 @@
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/instrument-serif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Instrument Serif";font-style:italic;src:url(assets/fonts/instrument-serif-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"DM Sans";src:url(assets/fonts/dm-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+button:focus-visible,a:focus-visible{outline:2px solid #ff503e;outline-offset:3px}
+body{margin:0;background:#0c0b0a}
+a{color:inherit}a:hover{color:#ff503e}
+.duo{background:#ff503e}.duo img{filter:grayscale(1) contrast(1.35) brightness(1.08);mix-blend-mode:multiply;transition:filter .8s,opacity .8s}
+.duo.reveal:hover img{filter:none;mix-blend-mode:normal}
+.glyph .on{opacity:0;transition:opacity .35s}.glyph:hover .on,.glyph:focus-visible .on,.on.lit{opacity:1}
+.glyph,.view,.strip{transition:background .3s}.glyph:hover,.view:hover,.strip:hover{background:#1a1917}
+.pill{transition:background .35s,color .35s}.pill:hover{background:#ff503e;color:#0c0b0a;border-color:#ff503e}
+.cell img{transition:transform 1.4s cubic-bezier(.2,.7,.1,1)}.cell:hover img{transform:scale(1.05)}
+@media (prefers-reduced-motion:reduce){.duo img,.cell img,.glyph .on{transition:none}}
+@media (max-width:820px){.split{flex-direction:column!important}.hide-sm{display:none!important}.grid6{grid-template-columns:repeat(3,minmax(0,1fr))!important}.cells{grid-template-columns:minmax(0,1fr)!important}.split>*{flex-basis:auto!important}}
+.skip{position:absolute;z-index:10;left:8px;top:-60px;padding:10px 14px;background:#0c0b0a;color:#efe9de;font-family:"DM Sans",sans-serif}.skip:focus{top:8px}
