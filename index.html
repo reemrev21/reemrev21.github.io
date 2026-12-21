@@ -3,376 +3,186 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Seungmin Lee — Made to be opened, not installed</title>
+  <title>Seungmin Lee — Frontend engineer &amp; creative developer</title>
   <meta name="description" content="Seungmin Lee, frontend engineer and creative developer. Gesture Lab, AIRPORT 24H and Arts District: works that open from a link, in the browser.">
-  <meta name="theme-color" content="#0c0b0a">
+  <meta name="theme-color" content="#0A0A0A">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Seungmin Lee — Made to be opened, not installed">
+  <meta property="og:title" content="Seungmin Lee — Frontend engineer &amp; creative developer">
   <meta property="og:description" content="Gesture Lab, AIRPORT 24H and Arts District: works that open from a link, in the browser.">
   <meta property="og:url" content="https://reemrev21.github.io/">
   <meta property="og:image" content="https://reemrev21.github.io/assets/browser-works-share.jpg">
-  <meta property="og:image:alt" content="A vermilion and monochrome print of an airport, painted roses and a tracked hand">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://reemrev21.github.io/">
   <link rel="icon" href="assets/icon.png" type="image/png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/gesture-study.webp" as="image" fetchpriority="high">
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div id="main" style="background: #0c0b0a; color: #efe9de; font-family: 'DM Sans', sans-serif; overflow: hidden">
+<header class="masthead wrap" id="top">
+  <a class="mark" href="#top"><span class="mark-dot" aria-hidden="true"></span>Seungmin Lee<span class="mark-long">&#160;— Portfolio</span></a>
+  <span class="mast-meta">Index 01—03</span>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="https://github.com/reemrev21">GitHub ↗</a>
+  </nav>
+</header>
 
-  <header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 32px; padding: 20px clamp(20px, 4vw, 64px); border-bottom: 1px solid #2a2825">
-    <a href="#index" style="font-family: 'Instrument Serif', serif; font-size: 26px; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Seungmin Lee</a>
-    <nav aria-label="Index" style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px">
-      <a href="#lab" style="min-height: 44px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none"><span style="color: #ff503e">01</span> Gesture Lab</a>
-      <a href="#tower" style="min-height: 44px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none"><span style="color: #ff503e">02</span> Airport 24H</a>
-      <a href="#district" style="min-height: 44px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none"><span style="color: #ff503e">03</span> Arts District</a>
-      <a href="https://github.com/reemrev21" style="min-height: 44px; display: inline-flex; align-items: center; text-decoration: none; color: #a39d92">GitHub ↗</a>
-    </nav>
-  </header>
-
-  <!-- ——— Index ——— -->
-  <section id="index" aria-labelledby="title" style="padding: clamp(56px, 8vw, 120px) clamp(20px, 4vw, 64px) clamp(60px, 8vw, 110px)">
-    <div class="split" style="display: flex; flex-wrap: wrap; gap: clamp(24px, 3vw, 40px) clamp(24px, 5vw, 80px); align-items: flex-end">
-      <h1 id="title" style="flex: 1 1 1000px; margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(72px, 12vw, 190px); line-height: 0.82; letter-spacing: -0.05em">Made to be opened,<br><em style="color: #ff503e">not installed.</em></h1>
-      <div style="flex: 0 1 340px; margin-left: auto; display: flex; flex-direction: column; gap: 16px; padding-bottom: 12px">
-        <p style="margin: 0; font-size: 17px; line-height: 1.55">Frontend engineer and creative developer. No store, no download: every work here opens from a link, in the browser you already have.</p>
-        <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; line-height: 1.7; color: #a39d92">3 works · every picture taken inside the work · hover a print to see its true colour</p>
-      </div>
-    </div>
-
-    <div class="cells" style="display: grid; grid-template-columns: 0.8fr 1.35fr 1fr; gap: 1px; margin-top: clamp(40px, 5vw, 72px); background: #2a2825; border: 1px solid #2a2825">
-      <a class="cell" href="#lab" style="display: flex; flex-direction: column; background: #0c0b0a; text-decoration: none">
-        <div style="overflow: hidden; height: clamp(220px, 24vw, 360px); display: grid; place-items: center; background: radial-gradient(circle at 50% 48%, #24221f, #0c0b0a 70%)"><img src="assets/glyphs/005-red.svg" alt="" style="display: block; width: 46%; height: 78%; object-fit: contain"></div>
-        <div style="display: flex; justify-content: space-between; align-items: baseline; padding: 16px 18px"><span style="font-family: 'Instrument Serif', serif; font-size: 30px">Gesture <em>Lab</em></span><span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #ff503e">No. 01</span></div>
-      </a>
-      <a class="cell" href="#tower" style="display: flex; flex-direction: column; background: #0c0b0a; text-decoration: none">
-        <div class="duo reveal" style="overflow: hidden; height: clamp(220px, 24vw, 360px)"><img src="assets/shots/airport-overview.jpg" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-        <div style="display: flex; justify-content: space-between; align-items: baseline; padding: 16px 18px"><span style="font-family: 'Instrument Serif', serif; font-size: 30px">Airport <em>24H</em></span><span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #ff503e">No. 02</span></div>
-      </a>
-      <a class="cell" href="#district" style="display: flex; flex-direction: column; background: #0c0b0a; text-decoration: none">
-        <div class="duo reveal" style="overflow: hidden; height: clamp(220px, 24vw, 360px)"><img src="assets/shots/arts-street.jpg" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%"></div>
-        <div style="display: flex; justify-content: space-between; align-items: baseline; padding: 16px 18px"><span style="font-family: 'Instrument Serif', serif; font-size: 30px">Arts <em>District</em></span><span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #ff503e">No. 03</span></div>
-      </a>
+<main id="main">
+  <section class="intro wrap" aria-labelledby="name">
+    <h1 id="name">Seungmin Lee</h1>
+    <div class="intro-side">
+      <p>Frontend engineer<br>&amp; creative developer</p>
+      <p class="mono muted">React / Next.js / TypeScript</p>
     </div>
   </section>
 
-  <!-- ——— No. 01 · Gesture Lab ——— -->
-  <section id="lab" aria-labelledby="t3" style="background: #0c0b0a; color: #efe9de; padding: clamp(80px, 10vw, 150px) clamp(20px, 4vw, 64px)">
-    <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding-bottom: 14px; border-bottom: 1px solid #3a3833; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px">
-      <span><span style="color: #ff503e">No. 01</span> / 03</span><span>Webcam interaction</span>
-    </div>
-    <div class="split" style="display: flex; gap: clamp(24px, 5vw, 80px); align-items: flex-start; margin-top: 32px">
-      <h2 id="t3" style="flex: 1 1 auto; margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(64px, 9vw, 140px); line-height: 0.84; letter-spacing: -0.04em">Gesture <em style="color: #ff503e">Lab</em></h2>
-      <div style="flex: 0 1 380px; display: flex; flex-direction: column; gap: 18px; padding-top: 10px">
-        <p style="margin: 0; font-size: 17px; line-height: 1.55">Pinch to pick up virtual beans, draw in the air, or stir a galaxy of particles with your hands.</p>
-        <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; line-height: 1.7; color: #a39d92">MediaPipe reads 21 hand landmarks · a TypeScript engine turns them into gestures · the webcam never leaves the browser</p>
-        <div style="display: flex; gap: 18px; align-items: center; flex-wrap: wrap">
-          <a class="pill" href="https://gesture-lab-zeta.vercel.app/en" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid #efe9de; border-radius: 999px; text-decoration: none; font-weight: 500">Raise a hand →</a>
-          <a href="https://github.com/reemrev21/Gesture-Lab" style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; min-height: 44px; display: inline-flex; align-items: center">source ↗</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="split" style="display: flex; gap: clamp(24px, 4vw, 64px); align-items: stretch; margin-top: clamp(48px, 6vw, 90px)">
-      <div style="flex: 0 1 420px; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; padding: 28px; border: 1px solid #3a3833">
-        <div style="display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #a39d92"><span>No. <span data-bind="sel.n">005</span></span><span><span data-bind="sel.c">Game</span></span></div>
-        <img src="assets/glyphs/005-red.svg" data-bind-src="sel.r" alt="Hand pose for Bean Transfer" data-bind-alt="sel.t" data-bind-alt-prefix="Hand pose for " style="display: block; width: 72%; aspect-ratio: 100 / 125; margin: 0 auto; object-fit: contain">
-        <p style="margin: 0; font-family: 'Instrument Serif', serif; font-size: 44px; line-height: 0.95; letter-spacing: -0.02em"><span data-bind="sel.t">Bean Transfer</span></p>
-      </div>
-      <div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-        <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #a39d92">AN INDEX OF HANDS — 17 POSES FROM THE LAB’S ARCHIVE</p>
-        <div class="grid6" style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1px; background: #2a2825; border: 1px solid #2a2825">
-
-            <button data-glyph="001" class="glyph" type="button" aria-pressed="false" aria-label="001 Hand Tracking Basics" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/001-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/001-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">001</span>
-            </button>
-
-            <button data-glyph="002" class="glyph" type="button" aria-pressed="false" aria-label="002 Two-Hand Meter" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/002-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/002-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">002</span>
-            </button>
-
-            <button data-glyph="003" class="glyph" type="button" aria-pressed="false" aria-label="003 Punch Meter" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/003-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/003-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">003</span>
-            </button>
-
-            <button data-glyph="004" class="glyph" type="button" aria-pressed="false" aria-label="004 Monitor Smash" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/004-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/004-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">004</span>
-            </button>
-
-            <button data-glyph="005" class="glyph" type="button" aria-pressed="true" aria-label="005 Bean Transfer" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #1f1d1a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/005-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0">
-                <img class="on lit" src="assets/glyphs/005-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #ff503e">005</span>
-            </button>
-
-            <button data-glyph="006" class="glyph" type="button" aria-pressed="false" aria-label="006 Swipe &amp; Flip" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/006-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/006-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">006</span>
-            </button>
-
-            <button data-glyph="007" class="glyph" type="button" aria-pressed="false" aria-label="007 Two-Hand Zoom" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/007-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/007-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">007</span>
-            </button>
-
-            <button data-glyph="008" class="glyph" type="button" aria-pressed="false" aria-label="008 Air Draw" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/008-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/008-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">008</span>
-            </button>
-
-            <button data-glyph="009" class="glyph" type="button" aria-pressed="false" aria-label="009 Masterpiece Puzzle" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/009-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/009-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">009</span>
-            </button>
-
-            <button data-glyph="011" class="glyph" type="button" aria-pressed="false" aria-label="011 Air Sculptor" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/011-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/011-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">011</span>
-            </button>
-
-            <button data-glyph="012" class="glyph" type="button" aria-pressed="false" aria-label="012 Finger Blade" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/012-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/012-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">012</span>
-            </button>
-
-            <button data-glyph="013" class="glyph" type="button" aria-pressed="false" aria-label="013 Air Gallery" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/013-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/013-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">013</span>
-            </button>
-
-            <button data-glyph="014" class="glyph" type="button" aria-pressed="false" aria-label="014 Gesture Globe" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/014-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/014-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">014</span>
-            </button>
-
-            <button data-glyph="015" class="glyph" type="button" aria-pressed="false" aria-label="015 Gesture Table Tennis" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/015-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/015-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">015</span>
-            </button>
-
-            <button data-glyph="016" class="glyph" type="button" aria-pressed="false" aria-label="016 Particle Universe" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/016-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/016-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">016</span>
-            </button>
-
-            <button data-glyph="017" class="glyph" type="button" aria-pressed="false" aria-label="017 Air Museum" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/017-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/017-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">017</span>
-            </button>
-
-            <button data-glyph="022" class="glyph" type="button" aria-pressed="false" aria-label="022 Hand Runner" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px 10px; min-height: 120px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="position: relative; display: block; width: 62%; aspect-ratio: 100 / 125">
-                <img src="assets/glyphs/022-paper.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.85">
-                <img class="on " src="assets/glyphs/022-red.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
-              </span>
-              <span style="font-size: 10px; color: #a39d92">022</span>
-            </button>
-
-          <a href="https://gesture-lab-zeta.vercel.app/en" style="display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; padding: 12px; min-height: 120px; background: #ff503e; color: #0c0b0a; text-decoration: none; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 11px; line-height: 1.4">All experiments<br>live at the lab ↗</a>
-        </div>
-        <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #a39d92">Each glyph is the hand shape an experiment listens for. Pick one to read it.</p>
-      </div>
-    </div>
+  <section class="covers wrap" id="work" aria-label="Selected work">
+    <a class="cover cover-lab" href="#lab">
+      <img class="hand" src="assets/gesture-study.webp" alt="A black-and-white hand pinching the air, with motion trails behind it" width="1683" height="2103" fetchpriority="high">
+      <svg class="lm-svg lm-desk" data-lm="desk" viewBox="0 0 823 900" preserveAspectRatio="none" aria-hidden="true" focusable="false"><line x1="385" y1="246" x2="595" y2="240"/><line x1="205" y1="384" x2="495" y2="340"/><line x1="495" y1="340" x2="655" y2="515"/><line x1="205" y1="496" x2="335" y2="615"/><line x1="335" y1="615" x2="495" y2="778"/><line x1="495" y1="778" x2="655" y2="515"/><circle cx="385" cy="246" r="4.5"/><circle cx="595" cy="240" r="4.5"/><circle cx="205" cy="384" r="4.5"/><circle cx="495" cy="340" r="4.5"/><circle cx="655" cy="515" r="4.5"/><circle cx="205" cy="496" r="4.5"/><circle cx="335" cy="615" r="4.5"/><circle cx="495" cy="778" r="4.5"/></svg><svg class="lm-svg lm-mob" data-lm="mob" viewBox="0 0 390 560" preserveAspectRatio="none" aria-hidden="true" focusable="false"><line x1="135" y1="118" x2="269" y2="114"/><line x1="20" y1="206" x2="205" y2="178"/><line x1="205" y1="178" x2="308" y2="290"/><line x1="20" y1="278" x2="103" y2="354"/><line x1="103" y1="354" x2="205" y2="458"/><line x1="205" y1="458" x2="308" y2="290"/><circle cx="135" cy="118" r="3.5"/><circle cx="269" cy="114" r="3.5"/><circle cx="20" cy="206" r="3.5"/><circle cx="205" cy="178" r="3.5"/><circle cx="308" cy="290" r="3.5"/><circle cx="20" cy="278" r="3.5"/><circle cx="103" cy="354" r="3.5"/><circle cx="205" cy="458" r="3.5"/></svg>
+      <span class="lm lm-desk" aria-hidden="true" style="left:74.00cqw;top:28.43cqw">12 MIDDLE_FINGER_TIP → x.45 y.21</span><span class="lm lm-desk" aria-hidden="true" style="left:3.04cqw;top:61.97cqw">04 THUMB_TIP  x.27 y.41</span><span class="lm lm-desk" aria-hidden="true" style="left:81.29cqw;top:63.55cqw">05 INDEX_MCP</span>
+      <span class="pointer-read" aria-hidden="true"><span class="pr-dot"></span><span class="pr-text">x.00 y.00</span></span>
+      <span class="kicker"><span class="red">№ 01</span> / Webcam interaction</span>
+      <h2 class="lab-title"><span class="lab-g">Gesture</span><span class="lab-l">Lab</span></h2>
+      <span class="cover-foot"><span class="cover-lede">Pinch, draw and stir particles with your bare hands.</span><span class="mono">Open the lab →</span></span>
+    </a>
+    <a class="cover cover-air" href="#tower">
+      <img src="assets/shots/tower-bw.jpg" alt="AIRPORT 24H in play: the apron from the tower, with flight strips and radar" width="800" height="450">
+      <span class="air-panel">
+        <span class="mono panel-top"><span class="red-deep">№ 02</span><span>Simulation</span></span>
+        <span class="air-word">Airport</span>
+        <span class="air-num">24H</span>
+        <span class="mono">Take the tower →</span>
+      </span>
+    </a>
+    <a class="cover cover-arts" href="#district">
+      <span class="print print-a"><img src="assets/shots/gallery-bw.jpg" alt="Inside a gallery in Arts District: a stone relief on a plinth" width="1600" height="900"></span>
+      <span class="print print-b"><img src="assets/shots/street-bw.jpg" alt="The ATELIER museum building on a paved plaza" width="1600" height="900"></span>
+      <span class="kicker"><span class="red">№ 03</span> / Exhibition</span>
+      <span class="arts-title"><span class="arts-a">Arts</span><span class="arts-d">District</span></span>
+    </a>
   </section>
 
-
-  <!-- ——— No. 02 · Airport 24H ——— -->
-  <section id="tower" aria-labelledby="t1" style="padding: clamp(60px, 8vw, 120px) clamp(20px, 4vw, 64px) clamp(60px, 8vw, 120px)">
-    <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding-bottom: 14px; border-bottom: 1px solid #3a3833; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px">
-      <span><span style="color: #ff503e">No. 02</span> / 03</span><span>3D simulation game</span>
-    </div>
-    <div class="split" style="display: flex; gap: clamp(24px, 5vw, 80px); align-items: flex-start; margin-top: 32px">
-      <h2 id="t1" style="flex: 1 1 auto; margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(64px, 9vw, 140px); line-height: 0.84; letter-spacing: -0.04em">Airport <em style="color: #ff503e">24H</em></h2>
-      <div style="flex: 0 1 380px; display: flex; flex-direction: column; gap: 18px; padding-top: 10px">
-        <p style="margin: 0; font-size: 17px; line-height: 1.55">Run the tower through a day of arrivals, departures, and changing weather. Every aircraft movement starts with your clearance.</p>
-        <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; line-height: 1.7; color: #a39d92">A deterministic simulation in a Web Worker · a finite state machine per aircraft · Blender models</p>
-        <div style="display: flex; gap: 18px; align-items: center; flex-wrap: wrap">
-          <a class="pill" href="https://airport-24h.vercel.app/" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid #efe9de; border-radius: 999px; text-decoration: none; font-weight: 500">Take the tower →</a>
-          <a href="https://github.com/reemrev21/airport-24h" style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; min-height: 44px; display: inline-flex; align-items: center">source ↗</a>
-        </div>
+  <!-- ——— 01 Gesture Lab ——— -->
+  <section class="project wrap" id="lab" aria-labelledby="lab-h">
+    <p class="rule mono"><span><span class="red">№ 01</span> / 03</span><span>Webcam interaction</span></p>
+    <div class="project-head">
+      <h2 id="lab-h" class="display">Gesture <span class="red">Lab</span></h2>
+      <div class="project-copy">
+        <p>Pinch to pick up virtual beans, draw in the air, or stir a galaxy of particles with your hands.</p>
+        <p class="mono muted">MediaPipe reads 21 hand landmarks · a TypeScript engine turns them into gestures · the webcam never leaves the browser</p>
+        <p class="links"><a class="btn" href="https://gesture-lab-zeta.vercel.app/en">Raise a hand →</a><a class="mono" href="https://github.com/reemrev21/Gesture-Lab">source ↗</a></p>
       </div>
     </div>
-
-    <div class="split" style="display: flex; flex-direction: row-reverse; gap: clamp(24px, 4vw, 64px); align-items: stretch; margin-top: clamp(48px, 6vw, 90px)">
-      <figure style="flex: 1 1 0; min-width: 0; margin: 0; display: flex; flex-direction: column; border: 1px solid #3a3833">
-        <div style="display: flex; justify-content: space-between; padding: 14px 18px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #a39d92"><span>No. 02.<span data-bind="air.k">A</span></span><span><span data-bind="air.label">Live · Tower camera</span></span></div>
-        <div class="duo reveal" data-bind-class="air.cls" style="overflow: hidden; aspect-ratio: 16 / 9"><img src="assets/shots/play-tower.jpg" data-bind-src="air.src" alt="AIRPORT 24H in play from the tower camera: flight strips, radar and radio log around the apron" data-bind-alt="air.alt" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-        <figcaption style="padding: 14px 18px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 11px; color: #a39d92"><span data-bind="air.note">08:14 · Runway 09 · Clear · Wind 050° 6kt · NMB432 pushback approved</span></figcaption>
+    <div class="lab-body">
+      <figure class="specimen">
+        <figcaption class="mono muted"><span>No. <span data-bind="sel.n">005</span></span><span data-bind="sel.c">Game</span></figcaption>
+        <img src="assets/glyphs/005-red.svg" data-bind-src="sel.r" data-bind-alt="sel.t" data-bind-alt-prefix="Hand pose for " alt="Hand pose for Bean Transfer">
+        <p class="specimen-name" data-bind="sel.t">Bean Transfer</p>
       </figure>
-      <div style="flex: 0 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-        <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #a39d92">VIEWS</p>
-        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: #2a2825; border: 1px solid #2a2825">
-
-            <button data-group="air" data-k="A" class="view" type="button" aria-pressed="true" style="display: flex; flex-direction: column; gap: 8px; padding: 10px; border: 0; background: #1f1d1a; color: #efe9de; cursor: pointer; text-align: left; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span class="duo" style="display: block; overflow: hidden; aspect-ratio: 16 / 10"><img src="assets/shots/play-tower.jpg" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
-              <span style="font-size: 11px; line-height: 1.4; color: #ff503e">02.A<br>Live · Tower camera</span>
-            </button>
-
-            <button data-group="air" data-k="B" class="view" type="button" aria-pressed="false" style="display: flex; flex-direction: column; gap: 8px; padding: 10px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; text-align: left; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span class="duo" style="display: block; overflow: hidden; aspect-ratio: 16 / 10"><img src="assets/shots/play-gate.jpg" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
-              <span style="font-size: 11px; line-height: 1.4; color: #a39d92">02.B<br>Live · Gate G3</span>
-            </button>
-
-            <button data-group="air" data-k="C" class="view" type="button" aria-pressed="false" style="display: flex; flex-direction: column; gap: 8px; padding: 10px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; text-align: left; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span class="duo" style="display: block; overflow: hidden; aspect-ratio: 16 / 10"><img src="assets/shots/airport-overview.jpg" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
-              <span style="font-size: 11px; line-height: 1.4; color: #a39d92">02.C<br>Overview</span>
-            </button>
-
+      <div class="index">
+        <p class="mono muted">An index of hands — 17 poses from the lab’s archive</p>
+        <div class="glyphs">
+          <button class="glyph" type="button" data-glyph="001" aria-pressed="false" aria-label="001 Hand Tracking Basics"><span class="glyph-art"><img class="off" src="assets/glyphs/001-ink.svg" alt=""><img class="on" src="assets/glyphs/001-red.svg" alt=""></span><span class="glyph-no">001</span></button>
+          <button class="glyph" type="button" data-glyph="002" aria-pressed="false" aria-label="002 Two-Hand Meter"><span class="glyph-art"><img class="off" src="assets/glyphs/002-ink.svg" alt=""><img class="on" src="assets/glyphs/002-red.svg" alt=""></span><span class="glyph-no">002</span></button>
+          <button class="glyph" type="button" data-glyph="003" aria-pressed="false" aria-label="003 Punch Meter"><span class="glyph-art"><img class="off" src="assets/glyphs/003-ink.svg" alt=""><img class="on" src="assets/glyphs/003-red.svg" alt=""></span><span class="glyph-no">003</span></button>
+          <button class="glyph" type="button" data-glyph="004" aria-pressed="false" aria-label="004 Monitor Smash"><span class="glyph-art"><img class="off" src="assets/glyphs/004-ink.svg" alt=""><img class="on" src="assets/glyphs/004-red.svg" alt=""></span><span class="glyph-no">004</span></button>
+          <button class="glyph" type="button" data-glyph="005" aria-pressed="true" aria-label="005 Bean Transfer"><span class="glyph-art"><img class="off" src="assets/glyphs/005-ink.svg" alt=""><img class="on" src="assets/glyphs/005-red.svg" alt=""></span><span class="glyph-no">005</span></button>
+          <button class="glyph" type="button" data-glyph="006" aria-pressed="false" aria-label="006 Swipe &amp; Flip"><span class="glyph-art"><img class="off" src="assets/glyphs/006-ink.svg" alt=""><img class="on" src="assets/glyphs/006-red.svg" alt=""></span><span class="glyph-no">006</span></button>
+          <button class="glyph" type="button" data-glyph="007" aria-pressed="false" aria-label="007 Two-Hand Zoom"><span class="glyph-art"><img class="off" src="assets/glyphs/007-ink.svg" alt=""><img class="on" src="assets/glyphs/007-red.svg" alt=""></span><span class="glyph-no">007</span></button>
+          <button class="glyph" type="button" data-glyph="008" aria-pressed="false" aria-label="008 Air Draw"><span class="glyph-art"><img class="off" src="assets/glyphs/008-ink.svg" alt=""><img class="on" src="assets/glyphs/008-red.svg" alt=""></span><span class="glyph-no">008</span></button>
+          <button class="glyph" type="button" data-glyph="009" aria-pressed="false" aria-label="009 Masterpiece Puzzle"><span class="glyph-art"><img class="off" src="assets/glyphs/009-ink.svg" alt=""><img class="on" src="assets/glyphs/009-red.svg" alt=""></span><span class="glyph-no">009</span></button>
+          <button class="glyph" type="button" data-glyph="011" aria-pressed="false" aria-label="011 Air Sculptor"><span class="glyph-art"><img class="off" src="assets/glyphs/011-ink.svg" alt=""><img class="on" src="assets/glyphs/011-red.svg" alt=""></span><span class="glyph-no">011</span></button>
+          <button class="glyph" type="button" data-glyph="012" aria-pressed="false" aria-label="012 Finger Blade"><span class="glyph-art"><img class="off" src="assets/glyphs/012-ink.svg" alt=""><img class="on" src="assets/glyphs/012-red.svg" alt=""></span><span class="glyph-no">012</span></button>
+          <button class="glyph" type="button" data-glyph="013" aria-pressed="false" aria-label="013 Air Gallery"><span class="glyph-art"><img class="off" src="assets/glyphs/013-ink.svg" alt=""><img class="on" src="assets/glyphs/013-red.svg" alt=""></span><span class="glyph-no">013</span></button>
+          <button class="glyph" type="button" data-glyph="014" aria-pressed="false" aria-label="014 Gesture Globe"><span class="glyph-art"><img class="off" src="assets/glyphs/014-ink.svg" alt=""><img class="on" src="assets/glyphs/014-red.svg" alt=""></span><span class="glyph-no">014</span></button>
+          <button class="glyph" type="button" data-glyph="015" aria-pressed="false" aria-label="015 Gesture Table Tennis"><span class="glyph-art"><img class="off" src="assets/glyphs/015-ink.svg" alt=""><img class="on" src="assets/glyphs/015-red.svg" alt=""></span><span class="glyph-no">015</span></button>
+          <button class="glyph" type="button" data-glyph="016" aria-pressed="false" aria-label="016 Particle Universe"><span class="glyph-art"><img class="off" src="assets/glyphs/016-ink.svg" alt=""><img class="on" src="assets/glyphs/016-red.svg" alt=""></span><span class="glyph-no">016</span></button>
+          <button class="glyph" type="button" data-glyph="017" aria-pressed="false" aria-label="017 Air Museum"><span class="glyph-art"><img class="off" src="assets/glyphs/017-ink.svg" alt=""><img class="on" src="assets/glyphs/017-red.svg" alt=""></span><span class="glyph-no">017</span></button>
+          <button class="glyph" type="button" data-glyph="022" aria-pressed="false" aria-label="022 Hand Runner"><span class="glyph-art"><img class="off" src="assets/glyphs/022-ink.svg" alt=""><img class="on" src="assets/glyphs/022-red.svg" alt=""></span><span class="glyph-no">022</span></button>
+          <a class="glyph-more mono" href="https://gesture-lab-zeta.vercel.app/en">All experiments live at the lab ↗</a>
         </div>
-        <p style="margin: 18px 0 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #a39d92">FLIGHT STRIPS — CLICK TO CLEAR</p>
-        <div style="display: flex; flex-direction: column; gap: 1px; background: #2a2825; border: 1px solid #2a2825">
-
-            <button data-strip="SLR856" class="strip" type="button" aria-pressed="false" style="display: grid; grid-template-columns: 6px 1fr auto; min-height: 60px; padding: 0; border: 0; background: #0c0b0a; color: #efe9de; text-align: left; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="background: #3a3833"></span>
-              <span style="display: flex; flex-direction: column; justify-content: center; padding: 8px 14px; gap: 3px">
-                <span style="font-size: 16px; font-weight: 500; text-decoration: none">SLR856</span>
-                <span style="font-size: 11px; color: #a39d92">A320 · Gate G1 · Ground handling</span>
-              </span>
-              <span style="display: flex; align-items: center; padding: 0 16px; border-left: 1px dashed #3a3833; font-size: 11px; color: #a39d92">HOLD</span>
-            </button>
-
-            <button data-strip="NMB1400" class="strip" type="button" aria-pressed="false" style="display: grid; grid-template-columns: 6px 1fr auto; min-height: 60px; padding: 0; border: 0; background: #0c0b0a; color: #efe9de; text-align: left; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="background: #3a3833"></span>
-              <span style="display: flex; flex-direction: column; justify-content: center; padding: 8px 14px; gap: 3px">
-                <span style="font-size: 16px; font-weight: 500; text-decoration: none">NMB1400</span>
-                <span style="font-size: 11px; color: #a39d92">B737 · Gate G3 · Ground handling</span>
-              </span>
-              <span style="display: flex; align-items: center; padding: 0 16px; border-left: 1px dashed #3a3833; font-size: 11px; color: #a39d92">HOLD</span>
-            </button>
-
-            <button data-strip="SLR323" class="strip" type="button" aria-pressed="false" style="display: grid; grid-template-columns: 6px 1fr auto; min-height: 60px; padding: 0; border: 0; background: #0c0b0a; color: #efe9de; text-align: left; cursor: pointer; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span style="background: #3a3833"></span>
-              <span style="display: flex; flex-direction: column; justify-content: center; padding: 8px 14px; gap: 3px">
-                <span style="font-size: 16px; font-weight: 500; text-decoration: none">SLR323</span>
-                <span style="font-size: 11px; color: #a39d92">B777 · from CDG · Approach</span>
-              </span>
-              <span style="display: flex; align-items: center; padding: 0 16px; border-left: 1px dashed #3a3833; font-size: 11px; color: #a39d92">HOLD</span>
-            </button>
-
-        </div>
+        <p class="muted small">Each glyph is the hand shape an experiment listens for. Pick one to read it.</p>
       </div>
     </div>
   </section>
 
-  <!-- ——— No. 03 · Arts District ——— -->
-  <section id="district" aria-labelledby="t2" style="padding: clamp(60px, 8vw, 120px) clamp(20px, 4vw, 64px) 0">
-    <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding-bottom: 14px; border-bottom: 1px solid #3a3833; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px">
-      <span><span style="color: #ff503e">No. 03</span> / 03</span><span>Virtual exhibition</span>
-    </div>
-    <div class="split" style="display: flex; gap: clamp(24px, 5vw, 80px); align-items: flex-start; margin-top: 32px">
-      <h2 id="t2" style="flex: 1 1 auto; margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(64px, 9vw, 140px); line-height: 0.84; letter-spacing: -0.04em">Arts <em style="color: #ff503e">District</em></h2>
-      <div style="flex: 0 1 380px; display: flex; flex-direction: column; gap: 18px; padding-top: 10px">
-        <p style="margin: 0; font-size: 17px; line-height: 1.55">Walk into galleries and museums, inspect 3D-scanned objects, or follow a bilingual docent tour through the collection.</p>
-        <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; line-height: 1.7; color: #a39d92">Streets and buildings made with code and Blender · artworks from open collections</p>
-        <div style="display: flex; gap: 18px; align-items: center; flex-wrap: wrap">
-          <a class="pill" href="https://arts-district.vercel.app/" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid #efe9de; border-radius: 999px; text-decoration: none; font-weight: 500">Walk the district →</a>
-          <a href="https://github.com/reemrev21/arts-district" style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; min-height: 44px; display: inline-flex; align-items: center">source ↗</a>
-        </div>
+  <!-- ——— 02 Airport 24H ——— -->
+  <section class="project wrap surface-console" id="tower" aria-labelledby="air-h">
+    <p class="rule mono"><span><span class="red">№ 02</span> / 03</span><span>3D simulation game</span></p>
+    <div class="project-head">
+      <h2 id="air-h" class="display">Airport <span class="red">24H</span></h2>
+      <div class="project-copy">
+        <p>Run the tower through a day of arrivals, departures, and changing weather. Every aircraft movement starts with your clearance.</p>
+        <p class="mono muted">A deterministic simulation in a Web Worker · a finite state machine per aircraft · Blender models</p>
+        <p class="links"><a class="btn" href="https://airport-24h.vercel.app/">Take the tower →</a><a class="mono" href="https://github.com/reemrev21/airport-24h">source ↗</a></p>
       </div>
     </div>
+    <figure class="stage">
+      <p class="console-bar mono" aria-hidden="true"><span><span class="live-dot"></span>Live · TWR</span><span>RWY 09</span><span>WIND 050° 6KT</span><span>VIS 10KM+</span><span class="hide-sm">AUTO CONTROL</span></p>
+      <img src="assets/shots/tower-bw.jpg" data-bind-src="air.src" data-bind-alt="air.alt" alt="AIRPORT 24H in play from the tower camera: flight strips, radar and radio log around the apron" width="800" height="450">
+      <figcaption class="mono"><span>No. 02.<span data-bind="air.k">A</span> · <span data-bind="air.label">Live · Tower camera</span></span><span data-bind="air.note">08:14 · Runway 09 · Clear · Wind 050° 6kt · NMB432 pushback approved</span></figcaption>
+    </figure>
+    <div class="controls">
+      <div><p class="mono muted">Views</p><div class="views views-3">
+          <button class="view" type="button" data-group="air" data-k="A" aria-pressed="true"><span class="view-art"><img src="assets/shots/tower-bw.jpg" alt=""></span><span class="view-label">02.A · Live · Tower camera</span></button>
+          <button class="view" type="button" data-group="air" data-k="B" aria-pressed="false"><span class="view-art"><img src="assets/shots/gate-bw.jpg" alt=""></span><span class="view-label">02.B · Live · Gate G3</span></button>
+          <button class="view" type="button" data-group="air" data-k="C" aria-pressed="false"><span class="view-art"><img src="assets/shots/overview-bw.jpg" alt=""></span><span class="view-label">02.C · Overview</span></button>
+      </div></div>
+      <div><p class="mono muted">Flight strips — click to clear</p><div class="strips">
+          <button class="strip" type="button" data-strip="SLR856" aria-pressed="false"><span class="strip-tab"></span><span class="strip-text"><span class="strip-call">SLR856</span><span class="strip-meta">A320 · Gate G1 · Ground handling</span></span><span class="strip-status">HOLD</span></button>
+          <button class="strip" type="button" data-strip="NMB1400" aria-pressed="false"><span class="strip-tab"></span><span class="strip-text"><span class="strip-call">NMB1400</span><span class="strip-meta">B737 · Gate G3 · Ground handling</span></span><span class="strip-status">HOLD</span></button>
+          <button class="strip" type="button" data-strip="SLR323" aria-pressed="false"><span class="strip-tab"></span><span class="strip-text"><span class="strip-call">SLR323</span><span class="strip-meta">B777 · from CDG · Approach</span></span><span class="strip-status">HOLD</span></button>
+      </div></div>
+    </div>
+  </section>
 
-    <div class="split" style="display: flex; flex-direction: row-reverse; gap: clamp(24px, 4vw, 64px); align-items: stretch; margin-top: clamp(48px, 6vw, 90px)">
-      <div style="flex: 0 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-        <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #a39d92">VIEWS</p>
-        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: #2a2825; border: 1px solid #2a2825">
-
-            <button data-group="art" data-k="A" class="view" type="button" aria-pressed="true" style="display: flex; flex-direction: column; gap: 8px; padding: 10px; border: 0; background: #1f1d1a; color: #efe9de; cursor: pointer; text-align: left; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span class="duo" style="display: block; overflow: hidden; aspect-ratio: 16 / 10"><img src="assets/shots/arts-street.jpg" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
-              <span style="font-size: 11px; color: #ff503e">03.A · The plaza</span>
-            </button>
-
-            <button data-group="art" data-k="B" class="view" type="button" aria-pressed="false" style="display: flex; flex-direction: column; gap: 8px; padding: 10px; border: 0; background: #0c0b0a; color: #efe9de; cursor: pointer; text-align: left; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace">
-              <span class="duo" style="display: block; overflow: hidden; aspect-ratio: 16 / 10"><img src="assets/shots/arts-gallery.jpg" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
-              <span style="font-size: 11px; color: #a39d92">03.B · Inside the gallery</span>
-            </button>
-
-        </div>
-        <div style="margin-top: 18px; padding: 20px 22px; border: 1px solid #3a3833; display: flex; flex-direction: column; gap: 10px">
-          <p style="margin: 0; font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.05"><em>Wall label</em></p>
-          <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #cfc9bd">Every work on the walls comes from an open collection, and its label says where it came from. The docent stops at each piece in turn.</p>
-        </div>
+  <!-- ——— 03 Arts District ——— -->
+  <section class="project wrap surface-wall" id="district" aria-labelledby="art-h">
+    <p class="rule mono"><span><span class="red">№ 03</span> / 03</span><span>Virtual exhibition</span></p>
+    <div class="project-head">
+      <h2 id="art-h" class="display">Arts <span class="serif red">District</span></h2>
+      <div class="project-copy">
+        <p>Walk into galleries and museums, inspect 3D-scanned objects, or follow a bilingual docent tour through the collection.</p>
+        <p class="mono muted">Streets and buildings made with code and Blender · artworks from open collections</p>
+        <p class="links"><a class="btn" href="https://arts-district.vercel.app/">Walk the district →</a><a class="mono" href="https://github.com/reemrev21/arts-district">source ↗</a></p>
       </div>
-      <figure style="flex: 1 1 0; min-width: 0; margin: 0; display: flex; flex-direction: column; border: 1px solid #3a3833">
-        <div style="display: flex; justify-content: space-between; padding: 14px 18px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #a39d92"><span>No. 03.<span data-bind="art.k">A</span></span><span><span data-bind="art.label">The plaza</span></span></div>
-        <div class="duo reveal" style="overflow: hidden; aspect-ratio: 16 / 9"><img src="assets/shots/arts-street.jpg" data-bind-src="art.src" alt="The ATELIER museum building at dusk on a paved plaza in Arts District" data-bind-alt="art.alt" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-        <figcaption style="padding: 14px 18px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 11px; color: #a39d92"><span data-bind="art.note">The ATELIER building · World Art · dusk</span></figcaption>
+    </div>
+    <div class="arts-body">
+      <figure class="paper">
+        <span class="paper-frame"><img src="assets/shots/street-bw.jpg" data-bind-src="art.src" data-bind-alt="art.alt" alt="The ATELIER museum building at dusk on a paved plaza in Arts District" width="1600" height="900"></span>
+        <figcaption class="mono muted">No. 03.<span data-bind="art.k">A</span> · <span data-bind="art.note">The ATELIER building · World Art · dusk</span></figcaption>
       </figure>
+      <div class="arts-side">
+        <p class="mono muted">Views</p>
+        <div class="views views-2">
+          <button class="view" type="button" data-group="art" data-k="A" aria-pressed="true"><span class="view-art"><img src="assets/shots/street-bw.jpg" alt=""></span><span class="view-label">03.A · The plaza</span></button>
+          <button class="view" type="button" data-group="art" data-k="B" aria-pressed="false"><span class="view-art"><img src="assets/shots/gallery-bw.jpg" alt=""></span><span class="view-label">03.B · Inside the gallery</span></button>
+        </div>
+        <div class="wall-label"><p class="wl-title"><span class="serif">Arts District</span></p><p class="wl-meta">Code, Blender, and works from open collections<br>Walk-in exhibition · bilingual docent</p><p class="wl-body">Every work on the walls comes from an open collection, and its label says where it came from. The docent stops at each piece in turn.</p></div>
+      </div>
     </div>
   </section>
 
-  <section aria-labelledby="t4" style="background: #0c0b0a; color: #efe9de; padding: 0 clamp(20px, 4vw, 64px) 32px">
-    <div class="split" style="display: flex; gap: clamp(24px, 5vw, 80px); align-items: flex-end; padding-top: clamp(64px, 8vw, 120px); border-top: 1px solid #3a3833">
-      <div style="flex: 1 1 0; min-width: 0">
-        <h2 id="t4" style="margin: 0 0 24px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.06em; color: #a39d92">ABOUT</h2>
-        <p style="margin: 0; font-family: 'Instrument Serif', serif; font-size: clamp(40px, 5.4vw, 84px); line-height: 0.98; letter-spacing: -0.025em">I’m Seungmin Lee. I build e-commerce storefronts with <em style="color: #ff503e">React, Next.js</em> and <em style="color: #ff503e">TypeScript</em>.</p>
+  <section class="about wrap" id="about" aria-labelledby="about-h">
+    <p class="rule mono"><span id="about-h">About</span><span>Seoul</span></p>
+    <div class="about-body">
+      <p class="about-lead"><span class="me">I’m Seungmin Lee.</span> I build <span style="white-space:nowrap">e-commerce</span> storefronts with <span class="tag red">React</span>, <span class="tag red">Next.js</span> and <span class="tag red">TypeScript</span>.</p>
+      <div class="about-side">
+        <p>My personal projects usually start with something I want to try for myself, like running an airport tower or walking through an art gallery in a browser.</p>
+        <p class="links"><a class="btn" href="https://github.com/reemrev21">Find me on GitHub ↗</a></p>
+        <p class="mono muted small">Type: Syne, JetBrains Mono, DM Sans, Bodoni Moda (SIL OFL 1.1).</p>
       </div>
-      <div style="flex: 0 1 360px; display: flex; flex-direction: column; gap: 20px">
-        <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #cfc9bd">My personal projects usually start with something I want to try for myself, like running an airport tower or walking through an art gallery in a browser.</p>
-        <a class="pill" href="https://github.com/reemrev21" style="display: inline-flex; align-self: flex-start; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid #efe9de; border-radius: 999px; text-decoration: none; font-weight: 500">Find me on GitHub ↗</a>
-      </div>
-    </div>
-    <p aria-hidden="true" style="margin: clamp(80px, 10vw, 140px) 0 0; font-family: 'Instrument Serif', serif; font-size: 18.5vw; line-height: 0.8; letter-spacing: -0.055em; white-space: nowrap">Seungmin <em style="color: #ff503e">Lee</em></p>
-    <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; margin-top: 56px; padding-top: 14px; border-top: 1px solid #3a3833; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #a39d92">
-      <span>© Seungmin Lee — end of index</span>
-      <a href="#index" style="min-height: 44px; display: inline-flex; align-items: center; margin: -14px 0">back to the index ↑</a>
     </div>
   </section>
-</div>
+</main>
+
+<footer class="footer wrap">
+  <p class="sign" aria-hidden="true">Seungmin<br><span class="red">Lee</span></p>
+  <p class="foot-row mono muted"><span>© Seungmin Lee</span><a href="#top">Back to top ↑</a></p>
+</footer>
 </body>
 </html>

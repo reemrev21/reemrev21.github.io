@@ -1,16 +1,13 @@
-# Seungmin Lee — Made to be opened, not installed
+# Seungmin Lee — Portfolio
 
-A dependency-free static portfolio (Version C). Open `index.html` directly, or run `python3 -m http.server 8000` in this folder and visit http://localhost:8000.
+A dependency-free static portfolio, set up for GitHub Pages at https://reemrev21.github.io/. Open `index.html` directly, or run `python3 -m http.server 8000` here and visit http://localhost:8000.
 
-- `index.html` — copy, links, search and sharing metadata.
-- `style.css` — fonts, vermilion duotone, hover states, responsive rules.
-- `app.js` — view switching (Airport 24H, Arts District), flight strips that clear on click, and the Index of Hands.
-- `assets/shots/` — screenshots taken inside AIRPORT 24H and Arts District.
-- `assets/glyphs/` — the 17 hand-pose glyphs from Gesture Lab, in paper and vermilion.
-- `assets/fonts/` — Instrument Serif and DM Sans (SIL OFL 1.1, licences included). IBM Plex Mono loads from Google Fonts and falls back to the system monospace.
+- `index.html` — copy, project links, anchors (#work, #lab, #tower, #district, #about), sharing metadata.
+- `style.css` — ink black #0A0A0A, charcoal #191919, off-white #EAE9E6, reds #E0201B / #C4161C; desktop and mobile covers are tuned separately.
+- `app.js` — the Index of Hands (17 poses), Airport 24H views and flight strips, Arts District views.
+- `assets/gesture-study.webp` — the Gesture Lab cover photograph.
+- `assets/shots/` — black-and-white screenshots taken inside AIRPORT 24H and Arts District.
+- `assets/glyphs/` — the 17 hand-pose glyphs from Gesture Lab, in ink and red.
+- `assets/fonts/` — Syne, JetBrains Mono, DM Sans and Bodoni Moda italic, all under the SIL Open Font License 1.1.
 
 Without JavaScript every section, picture and link still shows; only the view, strip and glyph buttons stop responding.
-
-The relief in the Arts District gallery view is *Western Paradise of the Buddha Amitabha*, National Museum of Asian Art (CC0).
-
-Set up for GitHub Pages at https://reemrev21.github.io/. If the repository name or a custom domain changes, update the canonical and Open Graph URLs in index.html. The share image (`assets/browser-works-share.jpg`) is still the previous version's artwork.
