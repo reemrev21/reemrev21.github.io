@@ -326,3 +326,10 @@ a:focus-visible,button:focus-visible,.film-range:focus-visible{outline:2px solid
   .film figcaption{padding-inline:var(--pad);gap:8px;font-size:10px}
   .film-steps{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Arts District cover below desktop: the photos sit side by side above the title, never behind it */
+@media (max-width:1023.98px){
+  .cover-arts .print{width:47%!important}
+  .cover-arts .print-a{left:5%;top:14%}
+  .cover-arts .print-b{left:48%;top:15%}
+}
