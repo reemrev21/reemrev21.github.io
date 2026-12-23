@@ -200,7 +200,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 @media (max-width:900px){.project-head,.about-body{flex-direction:column}.project-copy,.about-side{flex:0 0 auto;max-width:520px}}
 .glyph-more{overflow-wrap:anywhere;font-size:10px}
 @media (max-width:760px){.specimen-name{font-size:8.4vw}}
-@media (min-width:761px) and (max-width:900px){.intro h1{font-size:6vw}}
+@media (min-width:761px) and (max-width:1279px){.intro h1{font-size:6vw}}
 
 /* ——— 1. live pointer on the Gesture Lab cover ——— */
 .lm-svg circle{transition:r .3s}
