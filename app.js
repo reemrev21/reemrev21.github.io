@@ -40,6 +40,19 @@ document.querySelectorAll("button.glyph").forEach((button) => {
   });
 });
 
+/* ——— Analog Department: slide between the negative and the print ——— */
+document.querySelectorAll(".film-range").forEach((range) => {
+  const frame = range.parentElement;
+  const update = () => {
+    const v = +range.value;
+    // the thumb is 44px wide, so its centre stops 22px short of each edge
+    frame.style.setProperty("--cut", v === 0 ? "0%" : v === 100 ? "100%" : `calc(22px + (100% - 44px) * ${v / 100})`);
+    range.setAttribute("aria-valuetext", `${v}% negative, ${100 - v}% print`);
+  };
+  range.addEventListener("input", update);
+  update();
+});
+
 /* ——— Live landmarks: the hand's tracked points lean toward the pointer ——— */
 (() => {
   const cover = document.querySelector(".cover-lab");

@@ -17,7 +17,7 @@ body{margin:0;background:var(--ink);color:var(--paper);font:400 16px/1.5 var(--s
 h1,h2,p,figure{margin:0}
 img{display:block;max-width:100%}
 a{color:inherit}
-a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+a:focus-visible,button:focus-visible,.film-range:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 ::selection{background:var(--red);color:var(--ink)}
 .wrap{padding-inline:var(--pad);max-width:1600px;margin-inline:auto}
 .mono{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
@@ -41,10 +41,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .intro-side{display:flex;flex-direction:column;gap:10px;text-align:right;padding-bottom:4px;font-size:15px;line-height:1.35}
 
 /* covers */
-.covers{display:grid;grid-template-columns:60fr 40fr;grid-template-rows:1fr 1fr;gap:4px}
+.covers{display:grid;grid-template-columns:60fr 40fr;grid-template-rows:auto 1fr 1fr auto;gap:4px}
 .cover{position:relative;overflow:hidden;display:block;text-decoration:none;color:var(--paper);background:var(--ink)}
 .cover img{transition:transform 1.2s cubic-bezier(.2,.7,.1,1)}
-.cover-lab{grid-row:1 / span 2;aspect-ratio:823/900;container-type:inline-size}
+.cover-lab{grid-row:2 / span 2;aspect-ratio:823/900;container-type:inline-size}
 .hand{position:absolute;max-width:none;left:-7.9cqw;top:-1.22cqw;width:121.5cqw;height:auto}
 .cover-lab:hover .hand{transform:scale(1.025) translateX(-.6cqw)}
 .lm-svg{position:absolute;inset:0;width:100%;height:100%;fill:var(--ink);stroke:rgba(234,233,230,.75);stroke-width:1;vector-effect:non-scaling-stroke;pointer-events:none}
@@ -213,7 +213,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .pr-text{background:var(--ink);padding:3px 5px}
 
 /* ——— 2. surfaces ——— */
-.surface-console,.surface-wall{padding-bottom:clamp(72px,8vw,128px);box-shadow:0 0 0 100vmax var(--surface);clip-path:inset(0 -100vmax);background:var(--surface);margin-top:clamp(96px,11vw,180px);padding-top:clamp(56px,6vw,96px)}
+.surface-console,.surface-wall,.surface-night{padding-bottom:clamp(72px,8vw,128px);box-shadow:0 0 0 100vmax var(--surface);clip-path:inset(0 -100vmax);background:var(--surface);margin-top:clamp(96px,11vw,180px);padding-top:clamp(56px,6vw,96px)}
 
 /* Airport 24H — control console */
 .surface-console{--surface:#0F0F0F;background-image:linear-gradient(rgba(234,233,230,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(234,233,230,.045) 1px,transparent 1px);background-size:32px 32px}
@@ -258,6 +258,71 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .wl-title .serif{font-size:22px;color:var(--ink)}
 .wl-meta{font-size:12px;line-height:1.5;color:#66655F}
 .wl-body{font-size:13px;line-height:1.5}
-.surface-wall + .about{padding-top:clamp(96px,11vw,180px)}
 @media (max-width:760px){.hide-sm{display:none}.surface-console .strip[aria-pressed="true"]::after{right:84px;font-size:10px}.surface-console .stage{margin-inline:0}}
 @media (prefers-reduced-motion:reduce){.live-dot{animation:none}}
+
+/* ——— 3. Analog Department — film, then paper ——— */
+.cover-analog,.cover-radio{grid-column:1 / -1;container-type:inline-size}
+.cover-analog{--edge:44px;aspect-ratio:1376/670;background:#000}
+.cover-analog>img{position:absolute;left:0;top:var(--edge);width:112%;max-width:none;height:calc(100% - 2*var(--edge));object-fit:cover;object-position:50% 74%}
+.cover-analog::before,.cover-analog::after{content:"";position:absolute;left:0;right:0;height:var(--edge);background:#000;z-index:1}
+.cover-analog::before{top:0}.cover-analog::after{bottom:0}
+.cover-analog .cover-foot{justify-content:flex-end;bottom:16px;line-height:1;z-index:2}
+.analog-title{position:absolute;left:1.3cqw;bottom:calc(var(--edge) + 1.6cqw);z-index:2;font-family:var(--display);font-weight:800;text-transform:uppercase;text-shadow:0 0 2.4cqw rgba(0,0,0,.55)}
+.an-a,.an-d{display:block}
+.an-a{font-size:8.7cqw;line-height:.8;letter-spacing:-.055em}
+.an-d{font-size:5.14cqw;line-height:.9;letter-spacing:-.05em;margin-top:.5cqw}
+#analog .project-head{flex-direction:column;gap:clamp(24px,3vw,44px)}
+#analog .project-copy{flex:0 0 auto;width:100%;max-width:none;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) auto;gap:clamp(24px,4vw,64px);align-items:start;padding-top:0}
+.film{margin-top:clamp(40px,5vw,72px);background:#000;border-block:1px solid var(--line)}
+.film-frame{--cut:50%;position:relative;overflow:hidden;aspect-ratio:16/9}
+.film-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%}
+.film-neg{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+.film-line{position:absolute;top:0;bottom:0;left:var(--cut);width:2px;margin-left:-1px;background:var(--red);pointer-events:none}
+.film-line::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:44px;transform:translate(-50%,-50%);background:var(--red)}
+.film-range{position:absolute;inset:0;width:100%;height:100%;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:ew-resize;touch-action:pan-y}
+.film-range:focus-visible{outline-offset:-2px}
+.film-range::-webkit-slider-runnable-track{height:100%;background:transparent}
+.film-range::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:100%;background:transparent;border:0}
+.film-range::-moz-range-track{height:100%;background:transparent}
+.film-range::-moz-range-thumb{width:44px;height:100%;background:transparent;border:0;border-radius:0}
+.film figcaption{display:flex;justify-content:space-between;gap:16px;padding:14px 20px}
+.film-hint{color:var(--muted)}
+.film-steps{display:grid;grid-template-columns:minmax(0,16fr) minmax(0,12fr);gap:clamp(12px,1.6vw,24px);margin-top:clamp(12px,1.6vw,24px)}
+.film-steps img{width:100%;height:auto}
+.film-steps figcaption{padding-top:12px}
+
+/* ——— 4. Radio Nowhere — one object in a dark room ——— */
+.cover-radio{aspect-ratio:1376/520;background:#030303}
+.cover-radio>img{position:absolute;right:0;top:50%;width:62%;height:auto;transform:translateY(-50%)}
+.cover-radio:hover>img{transform:translateY(-50%) translateX(-6px)}
+.radio-title{position:absolute;left:1.3cqw;bottom:56px;font:800 4.3cqw/.9 var(--display);letter-spacing:-.055em;text-transform:uppercase;z-index:2}
+.radio-title span{display:block}
+.surface-night{--surface:#030303;margin-top:0}
+.surface-night .display .red{color:var(--muted)}
+#radio .display{font-size:clamp(44px,7vw,112px)}
+.receiver{margin-top:clamp(24px,3vw,48px)}
+.receiver img{width:100%;height:auto}
+.receiver figcaption{padding-top:12px;text-align:center}
+
+@media (max-width:760px){
+  .cover-analog,.cover-radio{grid-column:auto}
+  .cover-analog{--edge:38px;aspect-ratio:390/560}
+  .cover-analog>img{width:100%;height:calc(100% - var(--edge) - 36cqw);object-position:68% 50%}
+  .cover-analog::after{height:36cqw}
+  .an-a{font-size:13.6cqw}.an-d{font-size:8.03cqw;margin-top:1cqw}
+  .analog-title{left:3.1cqw;bottom:13.5cqw}
+  .cover-analog .cover-foot{bottom:14px}
+  #analog .display{font-size:7.9vw}
+  #radio .display{font-size:10vw}
+  #analog .project-copy{display:flex;gap:18px}
+  .cover-radio{aspect-ratio:390/400}
+  .cover-radio>img{top:40px;right:-14%;width:108%;transform:none}
+  .cover-radio:hover>img{transform:none}
+  .radio-title{left:3.1cqw;bottom:44px;font-size:10.4cqw}
+  .film{margin-inline:calc(-1 * var(--pad))}
+  .film-frame{aspect-ratio:1/1}
+  .film-frame img{object-position:67% 50%}
+  .film figcaption{padding-inline:var(--pad);gap:8px;font-size:10px}
+  .film-steps{grid-template-columns:minmax(0,1fr)}
+}
