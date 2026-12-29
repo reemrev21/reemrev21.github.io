@@ -53,6 +53,34 @@ document.querySelectorAll(".film-range").forEach((range) => {
   update();
 });
 
+/* ——— Last Sentences: a last word opens the page it came from. Each bar is one word, as long as the word it covers; 0 is a paragraph break ——— */
+const ENDINGS = {"frankenstein":{"s":"He was soon borne away by the waves and lost in darkness and distance.","t":"Frankenstein","by":"Mary Shelley, 1818","bars":[5,3,5,4,7,3,6,7,2,1,9,7,4,4,5,1,5,7,2,4,5,2,5,3,5,8,2,6,3,3,6,5,2,7,4,3,5,2,6,2,2,6,5,5,5,5,4,3,5,0,4,6,2,5,4,3,3,6,11,2,5,4,3,4,1,3,4,2,2,6,5,4,5,7,8,4,2,8,1,5,6,2,7,4,12,3,5,2,3,5,2,3,9,7,3,5,2,4,13,4,4,5,2,5,4,2,5,4,3,3,2,3,6,2,6,4,5,2,6,2,2,2,7,2,4,3,6,5,5,10,0,2,6,4,3,12,2,2,4,5,4,3,3,4,5,3,5,2,3,7]},"walden":{"s":"The sun is but a morning star.","t":"Walden","by":"Henry David Thoreau, 1854","bars":[2,5,3,5,4,9,3,6,5,5,3,3,4,6,3,4,5,4,10,6,2,10,2,3,4,3,4,2,8,9,2,5,2,3,8,2,3,5,3,6,5,5,3,4,9,9,4,3,9,2,3,13,5,5,9,7,3,3,3,5,2,3,10,6,2,4,2,4,3,5,3,7,6,3,12,4,5,4,6,9,4,7,3,10,10,2,5,3,7,6,4,2,5,0,1,2,3,3,4,4,2,8,4,7,3,5,3,4,2,3,9,2,4,6,5,4,5,2,4,3,5,4,2,5,3,5,5,4,3,3,4,2,8,2,3,4,4,3,5,2,5,2,3,6,5,2,4,3,2,5]},"crime-and-punishment":{"s":"That might be the subject of a new story, but our present story is ended.","t":"Crime and Punishment","by":"Fyodor Dostoevsky, 1866","bars":[3,11,3,2,4,4,3,9,3,11,2,10,0,3,3,3,4,7,8,4,4,3,2,5,3,3,5,3,6,3,3,3,2,5,3,2,12,5,4,3,3,6,10,2,3,10,5,6,4,5,6,2,3,9,2,5,9,2,4,7,4,4,4,5,2,4,2,5,5,5,2,6,4,4,5,5,2,3,3,4,4,3,3,4,5,3,2,5,3,3,8,4,2,5,4,2,3,6,3,3,4,2,5,4,3,5,9,5,10,0,3,4,2,3,9,2,1,3,5,3,5,2,3,7,7,2,1,4,3,5,2,3,7,13,2,3,7,4,3,5,4,8,2,3,10,4,1,3,7,5]},"the-island-of-doctor-moreau":{"s":"And so, in hope and solitude, my story ends.","t":"The Island of Doctor Moreau","by":"H. G. Wells, 1896","bars":[2,2,4,1,5,4,4,7,1,4,9,6,4,3,9,2,6,3,11,3,5,2,4,10,2,4,6,6,7,2,4,4,2,5,3,2,3,7,5,2,4,1,3,3,10,3,4,3,1,5,10,2,4,1,6,2,7,3,2,11,2,10,3,1,5,4,2,3,5,6,2,3,5,2,10,5,2,6,1,2,3,4,3,5,2,2,3,5,2,1,5,2,8,5,3,10,2,3,10,5,2,7,5,2,4,3,1,6,2,3,4,3,7,4,2,7,3,3,2,3,5,5,3,4,3,8,2,4,4,8,2,4,4,6,6,2,4,4,3,6,3,3,5,1,5,2,1,5,3,5]},"the-awakening":{"s":"There was the hum of bees, and the musky odor of pinks filled the air.","t":"The Awakening","by":"Kate Chopin, 1899","bars":[3,4,7,4,4,5,7,4,4,3,5,3,12,5,5,4,8,7,8,2,3,5,4,3,4,8,2,7,4,12,7,3,6,4,7,3,10,4,4,5,3,8,0,10,3,8,4,3,12,4,0,8,7,1,4,5,2,3,3,5,2,3,3,11,2,5,5,11,7,6,8,5,4,10,2,3,3,4,3,3,2,3,3,5,3,5,3,3,6,4,3,3,8,3,5,0,3,6,4,3,9,3,3,3,6,6,2,3,2,8,4,4,6,4,5,3,8,5,3,3,6,11,3,5,3,7,2,2,3,3,4,3,7,2,3,8,5,3,5,2,3,7,7,7,2,2,6,6,3,6]},"peter-pan":{"s":"When Margaret grows up she will have a daughter, who is to be Peter’s mother in turn; and thus it will go on, so long as children are gay and innocent and heartless.","t":"Peter Pan","by":"J. M. Barrie, 1911","bars":[6,0,5,6,2,3,7,0,4,4,3,6,0,3,2,4,3,6,8,6,4,5,3,5,2,6,2,2,3,6,10,0,3,4,1,5,2,4,5,5,7,0,4,3,3,5,5,4,5,0,2,6,2,3,3,5,3,4,3,4,9,3,4,7,2,3,5,3,2,3,7,8,4,8,4,3,3,5,4,4,2,5,2,6,0,2,3,4,2,6,3,3,3,3,4,8,6,3,3,6,6,6,3,3,4,8,4,4,4,2,3,1,6,9,4,1,8,6,9,3,5,6,8,5,6,4,2,8,5,5,3,8,3,5,3,2,3,10,5,3,5,3,7,5,8,2,5,2,7,8]},"the-age-of-innocence":{"s":"At that, as if it had been the signal he waited for, Newland Archer got up slowly and walked back alone to his hotel.","t":"The Age of Innocence","by":"Edith Wharton, 1920","bars":[3,8,2,4,8,4,5,5,2,4,4,3,3,5,4,1,4,5,4,3,5,3,5,4,2,8,4,5,3,4,3,1,4,4,4,4,5,5,2,6,2,7,3,5,2,7,2,1,11,4,3,5,4,7,6,6,3,2,1,6,0,5,4,4,2,2,4,4,2,1,4,4,2,8,5,7,4,3,3,4,4,4,4,6,2,7,6,4,3,4,4,3,6,2,3,4,2,3,7,9,4,6,0,2,3,3,1,4,4,2,3,5,2,3,10,5,3,4,5,7,4,3,8,2,6,1,5,5,7,3,8,3,1,6,5,1,11,4,3,2,3,8,4,2,3,8,3,6,3,9]},"the-great-gatsby":{"s":"So we beat on, boats against the current, borne back ceaselessly into the past.","t":"The Great Gatsby","by":"F. Scott Fitzgerald, 1925","bars":[13,2,7,10,3,8,4,2,4,3,3,4,4,2,7,4,9,12,2,3,8,3,7,0,3,2,1,3,5,8,2,3,4,7,6,1,7,2,8,6,4,2,5,6,3,3,5,5,2,3,3,2,7,5,2,3,4,1,4,3,2,4,4,5,3,3,5,4,4,6,2,5,4,2,5,6,4,2,5,3,2,3,3,4,4,2,3,7,6,4,9,4,2,4,4,9,6,3,5,5,3,4,6,2,3,8,6,2,5,3,6,0,6,8,2,3,5,6,3,9,6,4,4,2,4,7,6,3,2,6,2,5,3,6,2,6,8,2,4,3,7,7,3,3,4,7,3,3,4,7]}};
+
+(() => {
+  const page = document.querySelector(".last-page");
+  if (!page) return;
+  const bars = page.querySelector(".bars");
+  const part = (name) => page.querySelector(`[data-end-${name}]`);
+  document.querySelectorAll("button.end-word").forEach((button) => {
+    button.addEventListener("click", () => {
+      const end = ENDINGS[button.dataset.end];
+      bars.replaceChildren(...end.bars.map((n) => {
+        const el = document.createElement(n ? "i" : "b");
+        if (n) el.style.setProperty("--n", n);
+        return el;
+      }));
+      part("text").textContent = end.s.slice(0, -1);
+      part("stop").textContent = end.s.slice(-1);
+      part("title").textContent = end.t;
+      part("by").textContent = end.by;
+      pressOnly("button.end-word", button);
+      page.classList.remove("is-turning");
+      void page.offsetWidth; // restart the wipe
+      page.classList.add("is-turning");
+    });
+  });
+})();
+
 /* ——— Live landmarks: the hand's tracked points lean toward the pointer ——— */
 (() => {
   const cover = document.querySelector(".cover-lab");
