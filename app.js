@@ -81,6 +81,50 @@ const ENDINGS = {"frankenstein":{"s":"He was soon borne away by the waves and lo
   });
 })();
 
+/* ——— The Endless Sun: a day over Seoul, one frame every 20 minutes. SKY holds the sun's height in degrees at each step ——— */
+const SKY = [-20.3, -16.5, -12.8, -9.1, -5.4, -1.9, 1.5, 4.9, 8.1, 11.1, 14.0, 16.7, 19.3, 21.5, 23.6, 25.3, 26.8, 27.9, 28.7, 29.1, 29.2, 28.9, 28.2, 27.3, 25.9, 24.3, 22.4, 20.2, 17.8, 15.1, 12.3, 9.3, 6.2, 2.9, -0.5, -4.0, -7.6, -11.3, -15.0, -18.8];
+
+(() => {
+  const range = document.querySelector(".sky-range");
+  if (!range) return;
+  const img = document.querySelector(".sky-frame");
+  const time = document.querySelector("[data-sky-time]");
+  const state = document.querySelector("[data-sky-state]");
+  const clock = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
+  const file = (m) => `assets/sun/${clock(m).replace(":", "")}.webp`;
+  const phase = (deg, morning) => {
+    if (deg < -18) return "Night";
+    if (deg < -6) return "Twilight";
+    if (deg < 0) return morning ? "Dawn" : "Dusk";
+    if (deg < 12) return morning ? "Low morning sun" : "Low evening sun";
+    return "Daylight";
+  };
+  const update = () => {
+    const m = +range.value, deg = SKY[(m - range.min) / range.step];
+    const text = `${phase(deg, m < 720)}, ${Math.abs(deg)}° ${deg < 0 ? "below" : "above"} the horizon`;
+    img.src = file(m);
+    time.textContent = clock(m);
+    state.textContent = text;
+    range.setAttribute("aria-valuetext", `${clock(m)}, ${text.toLowerCase()}`);
+  };
+  range.addEventListener("input", update);
+
+  // fetch the day (about 300 KB) only once the reader is near it, so dragging never waits
+  const frames = [];
+  const load = () => {
+    for (let m = +range.min; m <= +range.max; m += +range.step) {
+      const frame = new Image();
+      frame.src = file(m);
+      frames.push(frame);
+    }
+  };
+  new IntersectionObserver((entries, seen) => {
+    if (!entries.some((e) => e.isIntersecting)) return;
+    seen.disconnect();
+    load();
+  }, { rootMargin: "600px" }).observe(range);
+})();
+
 /* ——— Live landmarks: the hand's tracked points lean toward the pointer ——— */
 (() => {
   const cover = document.querySelector(".cover-lab");
